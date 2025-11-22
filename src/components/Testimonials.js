@@ -4,17 +4,17 @@ const Testimonials = () => {
   const testimonials = [
     {
       text: "Une expérience culinaire exceptionnelle ! Le filet de bœuf était parfaitement cuit et l'ambiance du restaurant est à la fois élégante et chaleureuse.",
-      author: "Marie D.",
+      author: "Chaimae Errachidi",
       rating: 5
     },
     {
       text: "Le service était impeccable et les plats créatifs. J'ai particulièrement apprécié le risotto aux cèpes, un vrai délice ! Nous reviendrons certainement.",
-      author: "Thomas L.",
-      rating: 5
+      author: "Jalil B.",
+      rating: 4
     },
     {
       text: "Parfait pour une soirée en amoureux. L'ambiance est romantique, la carte des vins excellente et le personnel attentionné. Une adresse à recommander !",
-      author: "Sophie et Marc",
+      author: "Sarah K.",
       rating: 5
     }
   ];
